@@ -19,3 +19,11 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+-------------------------------------------------------------------------------
+ADDITIONAL SAFETY & ETHICAL USE DISCLAIMER:
+This software was developed strictly as an undergraduate academic prototype for social skills coaching and scaffolding . It incorporates an experimental machine learning safety classifier . 
+
+1. NOT A CLINICAL TOOL: This chatbot is NOT a diagnostic tool, a crisis helpline, a therapy platform, or a replacement for professional medical/psychological intervention .
+2. RISK OF FALSE NEGATIVES: The safety gating mechanisms are probabilistic and do not guarantee a 100% block rate on unsafe or self-harm content. 
+3. NO LIABILITY: Under no circumstances shall the author, supervisor, co-supervisor, or the University of Malta be held liable for any real-world distress, harm, or consequences resulting from omissions, system hallucinations, or failure of the moderation pipeline.
